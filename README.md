@@ -8,7 +8,7 @@ HuggingFace Daily: [🤗 Seg-Zero](https://huggingface.co/papers/2503.06520)
 Data: [🤗 RefCOCOg-9K](https://huggingface.co/datasets/Ricky06662/refCOCOg_9k_840) 
 [🤗 VisionReasoner-MultiObjects-7K](https://huggingface.co/datasets/Ricky06662/VisionReasoner_multi_object_7k_840)  
 Model: [🤗 Seg-Zero-7B](https://huggingface.co/Ricky06662/Seg-Zero-7B)  [🤗 VisionReasoner-7B](https://huggingface.co/Ricky06662/VisionReasoner-7B)   
-Relative Link: [VisionReasoner![[code]](https://img.shields.io/github/stars/dvlab-research/VisionReasoner)](https://github.com/dvlab-research/VisionReasoner)     
+Relative Link: [VisionReasoner![[code]](https://img.shields.io/github/stars/JIA-Lab-research/VisionReasoner)](https://github.com/JIA-Lab-research/VisionReasoner)     
 
 Overview of Seg-Zero:
 
@@ -29,7 +29,7 @@ Seg-Zero demonstrates following features:
 
 ## News
 
-[May 17th, 2025] 🔥 We release [VisionReasoner](https://github.com/dvlab-research/VisionReasoner)! VisionReasoner supports multi-objects and multi-tasks.  
+[May 17th, 2025] 🔥 We release [VisionReasoner](https://github.com/JIA-Lab-research/VisionReasoner)! VisionReasoner supports multi-objects and multi-tasks.  
 [March 11th, 2025] 🔥 [Paper](https://arxiv.org/abs/2503.06520) is coming!   
 [March 8th, 2025] 🔥 Seg-Zero is coming! We have released the code and training data.
 
@@ -73,7 +73,7 @@ Seg-Zero employs a decoupled architecture, including a reasoning model and segme
 ## Installation
 
 ```bash
-git clone https://github.com/dvlab-research/Seg-Zero.git
+git clone https://github.com/JIA-Lab-research/Seg-Zero.git
 cd Seg-Zero
 conda create -n visionreasoner python=3.12
 conda activate visionreasoner
@@ -129,7 +129,7 @@ Adjusting '--batch_size' in the bash scripts based on your GPU. And you will see
 </div> 
 
 > [!NOTE]
-> Results in VisionReasoner are evaluated within one checkpoint.  We recommand you to [VisionReasoner](https://github.com/dvlab-research/VisionReasoner) for evaluation on more tasks and more benchmarks.
+> Results in VisionReasoner are evaluated within one checkpoint.  We recommand you to [VisionReasoner](https://github.com/JIA-Lab-research/VisionReasoner) for evaluation on more tasks and more benchmarks.
 
 > [!NOTE]
 > However, in Seg-Zero, the best results on different benchmark are evaluated using different checkpoint. We just evaluate all available checkpoints and write down their value.  For someone who may care about the performance, we suggest you can evaluate all benchmark within one model and compare the value (of our released checkpoint) in your environment.
@@ -233,4 +233,4 @@ We would like to thank the following repos for their great work:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=dvlab-research/Seg-Zero&type=Date)](https://star-history.com/#dvlab-research/Seg-Zero&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=JIA-Lab-research/Seg-Zero&type=Date)](https://star-history.com/#JIA-Lab-research/Seg-Zero&Date)
